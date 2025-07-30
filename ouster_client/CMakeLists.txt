@@ -17,6 +17,7 @@ target_link_libraries(ouster_client
     Threads::Threads
     $<INSTALL_INTERFACE:CURL::libcurl>
   PRIVATE
+    Eigen3::Eigen
     $<BUILD_INTERFACE:CURL::libcurl>
     )
 target_compile_definitions(ouster_client PRIVATE EIGEN_MPL2_ONLY)
